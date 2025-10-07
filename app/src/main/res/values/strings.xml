@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">AC_MisSensores_7_10_2025</string>
+    <string name="tipo_sensor"></string>
+    <string name="potencia_sensor"></string>
+    <string name="nombre_sensor"></string>
+    <string name="version_sensor"></string>
+</resources>
